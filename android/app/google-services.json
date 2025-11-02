@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "49228983911",
+    "firebase_url": "https://doanmonhoc-95bfb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "doanmonhoc-95bfb",
+    "storage_bucket": "doanmonhoc-95bfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49228983911:android:ebc8c184b8ac4bc4e0eec2",
+        "android_client_info": {
+          "package_name": "com.example.quanlidatphongkhachsan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "49228983911-v39jpsqf02she00tj1c5e0dvugogj299.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_qju5ee4BiGtowb-ClBx-kv8njLJUzec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "49228983911-v39jpsqf02she00tj1c5e0dvugogj299.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
